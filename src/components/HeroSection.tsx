@@ -58,7 +58,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({ webinars }) => {
     return `${dayWithSuffix} ${month} ${year}`;
   };
 
-  const webinar = webinars[0]; // Get the first featured webinar
+  const webinar = webinars[webinars.length-1]; // Get the first featured webinar
  const getDurationLabel = (start: string, end: string): string => {
     const [startHour, startMinute] = start.split(':').map(Number);
     const [endHour, endMinute] = end.split(':').map(Number);
@@ -117,8 +117,8 @@ const HeroSection: React.FC<HeroSectionProps> = ({ webinars }) => {
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-gradient-theme">
               I will be your coach for  
               <span> {webinars[0] && (
-                getDurationLabel(webinars[0].startTime, webinars[0].endTime)
-              )}</span>
+                getDurationLabel(webinars[webinars.length-1].startTime, webinars[webinars.length-1].endTime)
+              )} </span>
               hours
             </h1>
 

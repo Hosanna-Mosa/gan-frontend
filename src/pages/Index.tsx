@@ -26,10 +26,12 @@ const Index = () => {
         },
       });
       const data = await res.json();
+      console.log("web data " , data);
+      
 
       if (data.success) {
-        const featuredWebinars = data.data.filter(item => item.isFeatured === true);
-        setWebinars(featuredWebinars);
+        // const featuredWebinars = data.data.filter(item => item.isFeatured === true);
+        setWebinars(data.data);
       }
     } catch (error) {
       console.error('Error fetching webinars:', error);
