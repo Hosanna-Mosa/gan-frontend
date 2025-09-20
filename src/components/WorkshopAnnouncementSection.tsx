@@ -97,13 +97,13 @@ const WorkshopAnnouncementSection: React.FC<Props> = ({ webinars }) => {
                 {webinars[0] && (
                   <>
                     <p className="text-base md:text-lg leading-tight uppercase">
-                      {getDurationLabel(webinars[0].startTime, webinars[0].endTime)}
+                      {getDurationLabel(webinars[webinars.length-1].startTime, webinars[webinars.length-1].endTime)}
                     </p>
                     <p className="text-base md:text-lg leading-tight uppercase">
-                      On {formatDateWithSuffix(webinars[0].date)}
+                      On {formatDateWithSuffix(webinars[webinars.length-1].date)}
                     </p>
                     <p className="text-sm md:text-base font-semibold mt-1">
-                      ({formatTo12Hour(webinars[0].startTime)} - {formatTo12Hour(webinars[0].endTime)} IST)
+                      ({formatTo12Hour(webinars[webinars.length-1].startTime)} - {formatTo12Hour(webinars[webinars.length-1].endTime)} IST)
                     </p>
                   </>
                 )}
