@@ -129,7 +129,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({ webinars }) => {
             <div className="mt-8 space-y-4 text-lg text-muted-foreground">
               <div className="flex items-center justify-center md:justify-start gap-3">
                 <Users className="w-6 h-6 text-primary" />
-                <span>Trained over <strong>400,000+</strong> Students</span>
+                <span>Trained over <strong>105+</strong> Students</span>
               </div>
               <div className="flex items-center justify-center md:justify-start gap-3">
                 <Calendar className="w-6 h-6 text-primary" />

@@ -20,7 +20,7 @@ const SocialProofSection: React.FC = () => {
           />
           <AnimatedText
             tag="p"
-            text="Join a community of over 400,000+ successful students and entrepreneurs."
+            text="Join a community of over 105+ successful students and entrepreneurs."
             animationType="fade-in-up"
             delay={isVisible ? 400 : 0}
             className="text-lg md:text-xl text-foreground/80 max-w-3xl mx-auto"
@@ -35,11 +35,11 @@ const SocialProofSection: React.FC = () => {
             <p className="text-card-foreground/70">Average Rating</p>
           </div>
           <div className="p-6 bg-card rounded-xl shadow-lg hover:shadow-primary/20 transition-shadow">
-            <h3 className="text-4xl font-bold text-primary">400,000+</h3>
+            <h3 className="text-4xl font-bold text-primary">105+</h3>
             <p className="text-card-foreground/70">Students Trained</p>
           </div>
           <div className="p-6 bg-card rounded-xl shadow-lg hover:shadow-primary/20 transition-shadow">
-            <h3 className="text-4xl font-bold text-primary">70,000+</h3>
+            <h3 className="text-4xl font-bold text-primary">75+</h3>
             <p className="text-card-foreground/70">Positive Reviews</p>
           </div>
         </div>
