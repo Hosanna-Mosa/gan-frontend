@@ -21,7 +21,7 @@ export const PaymentPopup: React.FC<PaymentPopupProps> = ({
 }) => {
  const formattedPrice = typeof price === 'number' ? price.toLocaleString('en-IN') : '0';
   const isPremium = price == 24999;
-  const logoUrl = "https://res.cloudinary.com/dnbqgzh4t/image/upload/v1750101257/o05dnsacist7jxljfilu.png";
+  const logoUrl = "https://res.cloudinary.com/dk6rrrwum/image/upload/v1758643613/logo_dyuw9k.png";
 
   return (
     <Dialog open={isOpen} onOpenChange={onClose}>
