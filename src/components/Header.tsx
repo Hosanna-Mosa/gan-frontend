@@ -10,7 +10,7 @@ const Header: React.FC = () => {
   const { isPopupOpen, selectedCourse, openPopup, closePopup, proceedToBooking } = usePaymentPopup();
 
   // Updated logo URL - using the direct Cloudinary link you provided
-  const logoUrl = "https://res.cloudinary.com/dnbqgzh4t/image/upload/v1750154676/zd8qkexpsabjzo1mgm5o.png";
+  const logoUrl = "https://res.cloudinary.com/debkym1hf/image/upload/v1759306832/header-logo_j3r0ra.png";
 
   const navLinks = [
     { href: '/', label: 'Home' },
